@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Imagen Información: Pollo Agridulce</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <div id="tarjeta">
+    <div class="receta-item">
+      <img src="img/pollo-agridulce1.jpeg" alt="Pollo Agridulce" id="img-pollo" onclick="mostrarReceta('info-pollo')">
+    </div>
+    
+    <div id="info-pollo" class="info-receta">
+      <div class="receta-content">
+        <div class="receta-texto">
+          <h3>Pollo Agridulce</h3>
+          <h3>Ingredientes:</h3>
+          <ul>
+            <li>500 g de pechuga de pollo</li>
+            <li>1 pimiento rojo y 1 verde</li>
+            <li>1 cebolla mediana</li>
+            <li>3 cucharadas de salsa de soja</li>
+            <li>4 cucharadas de salsa agridulce</li>
+            <li>2 cucharadas de maicena</li>
+            <li>1 taza de piña en trozos</li>
+            <li>Aceite vegetal para freír</li>
+            <li>Sal y pimienta al gusto</li>
+          </ul>
+          <h3>Preparación:</h3>
+          <p>
+            Corta el pollo en trozos y pásalos por maicena. Fríelos hasta que estén dorados. 
+            En un sartén, sofríe los pimientos y la cebolla. Agrega el pollo, la salsa de soja, 
+            la salsa agridulce y los trozos de piña. Cocina 5 minutos hasta que la salsa espese. 
+            Sirve caliente con arroz blanco. ¡Delicioso y auténtico sabor oriental!
+          </p>
+        </div>
+        <div class="receta-imagen">
+          <img src="img/pollo-agridulce1.jpeg" alt="Pollo Agridulce" />
+        </div>
+      </div>
+      <button class="boton-cerrar" onclick="cerrarReceta('info-pollo')">Cerrar Receta</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
